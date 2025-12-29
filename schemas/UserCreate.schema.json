@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UserCreateMinimal",
+  "description": "Création par admin d’un utilisateur Responsable avec seulement identifiant (login) et motDePasse.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["identifiant", "motDePasse"],
+  "properties": {
+    "identifiant": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifiant (login) de l’utilisateur."
+    },
+    "motDePasse": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Mot de passe initial."
+    }
+  }
+}
